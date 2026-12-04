@@ -1,0 +1,24 @@
+{
+ "model": "Tongyi-MAI/Z-Image-Turbo",
+ "gpu": "NVIDIA L40S",
+ "size": "1344x896",
+ "steps": 9,
+ "seed": 7,
+ "script_started_unix": 1796368650.1,
+ "load_s": 542.8,
+ "gen_s": {
+  "01_cathedral": 5.69,
+  "02_bridge": 5.19,
+  "03_rooftops": 5.2,
+  "04_canal": 5.22,
+  "05_market": 5.23,
+  "06_library": 5.24,
+  "07_station": 5.25,
+  "08_garden": 5.26,
+  "09_clocktower": 5.27,
+  "10_harbour": 5.27
+ },
+ "gen_median_s": 5.25,
+ "peak_vram_gb": 22.0,
+ "startup_s": 261
+}
